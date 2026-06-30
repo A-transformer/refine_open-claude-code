@@ -1,0 +1,16 @@
+{
+  "name": "refine-open-claude-code",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.3.14",
+  "scripts": {
+    "install:runtime": "cd run && bun install",
+    "postinstall": "bun run install:runtime",
+    "start": "bash ./run.sh",
+    "run": "bash ./run.sh",
+    "glm52": "OPEN_CLAUDE_ENV_FILE=run/.env.glm52 bash ./run.sh",
+    "test": "bun test tests/",
+    "check": "bash -n run.sh && bash -n run-glm52.sh && bun test tests/"
+  }
+}

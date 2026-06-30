@@ -1,0 +1,55 @@
+
+# runtime / generated
+run/node_modules/
+run/work/
+run/.cache/
+run/.tmp/
+run/tmp/
+run/dist/
+run/build/
+node_modules/
+.cache/
+.tmp/
+tmp/
+dist/
+build/
+coverage/
+*.log
+
+# local secrets — never commit real env files
+.env
+.env.*
+!.env.example
+!*.env.example
+!run/.env.glm52.example
+*.key
+*.pem
+
+# dependencies
+node_modules/
+run/node_modules/
+
+# generated runtime
+run/work/
+run/dist/
+dist/
+coverage/
+
+# logs
+*.log
+
+# local secrets
+.env
+.env.*
+run/.env.glm52
+run/.env.deepseek
+*.key
+*.pem
+
+# allow env examples
+!.env.example
+!*.env.example
+!run/.env.glm52.example
+
+# macOS
+.DS_Store
